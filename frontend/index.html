@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AQI Safe Navigation</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div id="controls">
+
+    <input id="start" type="text" placeholder="Enter Start Location">
+    <input id="end" type="text" placeholder="Enter Destination">
+
+    <button onclick="calculateRoute()">Find Route</button>
+
+    <label>
+        <input type="checkbox" id="heatmapToggle">
+        Show Pollution Heatmap
+    </label>
+
+</div>
+
+<div id="aqiResult"></div>
+
+<div id="map"></div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+
+<script src="js/map.js"></script>
+<script src="js/api.js"></script>
+<script src="js/heatmap.js"></script>
+
+</body>
+</html>
